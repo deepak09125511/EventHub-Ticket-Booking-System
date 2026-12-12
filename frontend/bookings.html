@@ -1,0 +1,28 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventHub - My Bookings</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>EventHub</h2>
+        <div>
+            <a href="dashboard.html" style="color:white;">Dashboard</a>
+            <button onclick="logout()" class="logout-btn">Logout</button>
+        </div>
+    </nav>
+
+    <main class="dashboard-container">
+        <h1>My Bookings</h1>
+        <div id="bookingsList">Loading bookings...</div>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/bookings.js"></script>
+</body>
+</html>

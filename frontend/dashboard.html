@@ -1,0 +1,52 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventHub - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>EventHub</h2>
+        <div>
+            <span id="welcomeUser">Welcome!</span>
+            <button onclick="logout()" class="logout-btn">Logout</button>
+        </div>
+    </nav>
+
+    <main class="dashboard-container">
+        <h1>Dashboard</h1>
+        <p>Welcome to EventHub. Discover and book your favourite events!</p>
+
+        <section class="dashboard-actions">
+            <div class="dashboard-card">
+                <h3>Browse Events</h3>
+                <p>Explore upcoming events and book your tickets.</p>
+                <button class="btn" onclick="viewEvents()">View Events</button>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>My Bookings</h3>
+                <p>View and manage your event bookings.</p>
+                <button class="btn" onclick="viewBookings()">My Bookings</button>
+            </div>
+
+            <div class="dashboard-card" id="adminCard" style="display:none;">
+                <h3>Admin Panel</h3>
+                <p>Manage events and available seats.</p>
+                <button class="btn" onclick="adminPanel()">Manage Events</button>
+            </div>
+        </section>
+
+        <section id="content">
+            <!-- Events and bookings will appear here -->
+        </section>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
